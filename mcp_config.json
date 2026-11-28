@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "quikirr": {
+      "url": "https://mcp.quikirr.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "quikirr",
+  "displayName": "Quikirr",
+  "version": "1.0.3",
+  "description": "Customer analytics from your Quikirr account: analyze revenue workbooks, read ARR and retention results, configure cuts, and export Excel.",
+  "logo": "assets/quikirr-icon-light.png",
+  "suggestedPrompts": [
+    "Show my Quikirr analyses and summarize the latest results.",
+    "Analyze this revenue workbook in Quikirr.",
+    "Add Region alongside Segment in my Summary Waterfalls, then export the Excel workbook."
+  ],
+  "author": {
+    "name": "Quikirr",
+    "url": "https://quikirr.com"
+  },
+  "homepage": "https://quikirr.com/connectors"
+}
